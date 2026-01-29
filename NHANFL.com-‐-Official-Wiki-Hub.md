@@ -1,4 +1,3 @@
-# NHANFL.com - Official Wiki Hub
 Welcome to the official documentation and resource hub for **NHANFL.com**, a premier digital media outlet dedicated to comprehensive coverage of the National Football League (NFL).
 
 ## About NHANFL
